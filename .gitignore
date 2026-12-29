@@ -1,0 +1,17 @@
+# Virtuele omgeving en caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Gegenereerde data en modellen (maak je opnieuw met run_pipeline.py)
+data/
+models/
+
+# Editor en besturingssysteem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

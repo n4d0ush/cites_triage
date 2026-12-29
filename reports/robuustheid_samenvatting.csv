@@ -1,0 +1,7 @@
+,illegaal_gevonden,illegaal_gevonden,illegaal_gevonden,recall,recall,recall,onterecht_NT2,onterecht_NT2,onterecht_NT2,onterecht_standaard,onterecht_standaard,onterecht_standaard
+,mean,min,max,mean,min,max,mean,min,max,mean,min,max
+methode,,,,,,,,,,,,
+baseline,44.6,31,52,0.303,0.271,0.356,0.207,0.141,0.27,0.146,0.127,0.166
+checklist,85.0,64,95,0.579,0.52,0.651,0.102,0.035,0.169,0.075,0.063,0.098
+model,100.1,79,112,0.683,0.642,0.718,0.079,0.05,0.116,0.062,0.043,0.101
+toeval,13.1,8,17,0.089,0.071,0.117,0.085,0.055,0.116,0.1,0.09,0.111
